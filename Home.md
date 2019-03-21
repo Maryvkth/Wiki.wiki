@@ -4,9 +4,6 @@ Our team name is team-02. Our group has Mary as our team leader, Qiu E and Ashle
 This game allows multiplayer to play together. The game platform will target everyone from young kids to adults who prefer to play puzzle like games. It can also allow kids who are visually impact to play because it has colourful graphic and attractive design. It has simple iconic audio style.
 # Game screens and flow
 ![](https://user-images.githubusercontent.com/48543658/54742477-7fd4b900-4bfc-11e9-94be-7a466e118992.jpg)
-
-
-![flowchart](https://github.com/Maryvkth/Wiki/issues/1#issue-423629925)
 # User interface
 As the player clicks on the tetris icon or the game itself, a colorful main screen as shown in the pictures below appears. This screen gives the player a rough idea on what they should expect and what the game is about.
 
