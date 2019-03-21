@@ -7,4 +7,4 @@ This game allows multiplayer to play together. The game platform will target eve
 As the player clicks on the tetris icon or the game itself, a colorful main screen as shown in the pictures below appears. This screen gives the player a rough idea on what they should expect and what the game is about.
 
 **The main screen of the game as it is opened**
-![](![](https://eaassets-a.akamaihd.net/wwce-hc-aem-dispatcher/eahelp/articles/tetris%20blitz/how-to-find-tetris-blitz-id-open-game.jpg))
+![](https://eaassets-a.akamaihd.net/wwce-hc-aem-dispatcher/eahelp/articles/tetris%20blitz/how-to-find-tetris-blitz-id-open-game.jpg)
