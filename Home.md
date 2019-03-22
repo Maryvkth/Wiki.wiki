@@ -44,6 +44,7 @@ _Figure: language_
 _Figure: about_
 
 ![](https://user-images.githubusercontent.com/48543658/54832733-ae838a00-4cf7-11e9-88cc-b66b0cfe361b.jpg)
+
 _Figure: how to play_
 # User interface
 As the player clicks on the tetris icon or the game itself, a colorful main screen as shown in the pictures below appears. This screen gives the player a rough idea on what they should expect and what the game is about.
