@@ -33,7 +33,7 @@ _Figure: In-game_
 
 ![](https://user-images.githubusercontent.com/48543658/54831287-0b317580-4cf5-11e9-8dbc-9077e2381b04.jpg)
 
-_Figure: high score_
+_Figure: result_
 
 ![language](https://user-images.githubusercontent.com/48543658/54832756-c0652d00-4cf7-11e9-8931-807a1a1c2260.jpg)
 
@@ -46,6 +46,10 @@ _Figure: about_
 ![](https://user-images.githubusercontent.com/48543658/54832733-ae838a00-4cf7-11e9-88cc-b66b0cfe361b.jpg)
 
 _Figure: how to play_
+
+![](https://user-images.githubusercontent.com/48543658/54833344-dcb59980-4cf8-11e9-9618-4d9ba41f3e71.jpg)
+
+_Figure: high score_
 # User interface
 As the player clicks on the tetris icon or the game itself, a colorful main screen as shown in the pictures below appears. This screen gives the player a rough idea on what they should expect and what the game is about.
 
