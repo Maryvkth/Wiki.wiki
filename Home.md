@@ -6,10 +6,27 @@ This game allows multiplayer to play together. The game platform will target eve
 ![](https://user-images.githubusercontent.com/48543658/54742477-7fd4b900-4bfc-11e9-94be-7a466e118992.jpg)
 _Figure: flowchart of the Tetris_
 
+![](https://user-images.githubusercontent.com/48543658/54831171-d3c2c900-4cf4-11e9-91d0-e5775bbc9a26.jpg)
+_Figure: main page_
+
+![](https://user-images.githubusercontent.com/48543658/54831196-e1784e80-4cf4-11e9-8945-a1aa7ae07dda.jpg)
+_Figure: main screen_
+
+![](https://user-images.githubusercontent.com/48543658/54831216-eb01b680-4cf4-11e9-81e1-ed0d107103ea.jpg)
+_Figure: main menu_
+
+![](https://user-images.githubusercontent.com/48543658/54831271-ffde4a00-4cf4-11e9-85a6-847ac0f68720.jpg)
+_Figure: before game_
+
 ![](https://user-images.githubusercontent.com/48543658/54831355-2a300780-4cf5-11e9-8e5d-b16d3e2b7732.jpg)
 
 _Figure: splash screen of Tetris_
 
+![](https://user-images.githubusercontent.com/48543658/54831253-f7860f00-4cf4-11e9-816b-20d1afef6ca9.jpg)
+_Figure: In-game_
+
+![](https://user-images.githubusercontent.com/48543658/54831287-0b317580-4cf5-11e9-8dbc-9077e2381b04.jpg)
+_Figure: high score_
 
 # User interface
 As the player clicks on the tetris icon or the game itself, a colorful main screen as shown in the pictures below appears. This screen gives the player a rough idea on what they should expect and what the game is about.
