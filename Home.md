@@ -5,7 +5,9 @@ This game allows multiplayer to play together. The game platform will target eve
 # Game screens and flow
 ![](https://user-images.githubusercontent.com/48543658/54742477-7fd4b900-4bfc-11e9-94be-7a466e118992.jpg)
 _Figure: flowchart of the Tetris_
+
 ![](https://user-images.githubusercontent.com/48543658/54829644-cce68700-4cf1-11e9-96bc-8184b34eba8f.jpg)
+
 _Figure: splash screen of Tetris_
 # User interface
 As the player clicks on the tetris icon or the game itself, a colorful main screen as shown in the pictures below appears. This screen gives the player a rough idea on what they should expect and what the game is about.
