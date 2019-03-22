@@ -34,12 +34,15 @@ _Figure: In-game_
 ![](https://user-images.githubusercontent.com/48543658/54831287-0b317580-4cf5-11e9-8dbc-9077e2381b04.jpg)
 
 _Figure: high score_
+
 ![language](https://user-images.githubusercontent.com/48543658/54832756-c0652d00-4cf7-11e9-8931-807a1a1c2260.jpg)
 
 _Figure: language_
+
 ![](https://user-images.githubusercontent.com/48543658/54832751-b93e1f00-4cf7-11e9-8c34-7d6827456f0f.jpg)
 
 _Figure: about_
+
 ![](https://user-images.githubusercontent.com/48543658/54832733-ae838a00-4cf7-11e9-88cc-b66b0cfe361b.jpg)
 _Figure: how to play_
 # User interface
