@@ -21,23 +21,7 @@ Once the user open this game, it will first come out a screen to allow the user 
 
 ![](https://user-images.githubusercontent.com/48543658/54831216-eb01b680-4cf4-11e9-81e1-ed0d107103ea.jpg)
 
-**_Figure: main menu_**
-
-![](https://user-images.githubusercontent.com/48543658/54831271-ffde4a00-4cf4-11e9-85a6-847ac0f68720.jpg)
-
-**_Figure: before game (choose power)_**
-
-![](https://user-images.githubusercontent.com/48543658/54831355-2a300780-4cf5-11e9-8e5d-b16d3e2b7732.jpg)
-
-**_Figure: splash screen of Tetris_**
-
-![](https://user-images.githubusercontent.com/48543658/54831253-f7860f00-4cf4-11e9-816b-20d1afef6ca9.jpg)
-
-**_Figure: In-game_**
-
-![](https://user-images.githubusercontent.com/48543658/54831287-0b317580-4cf5-11e9-8dbc-9077e2381b04.jpg)
-
-**_Figure: result(after end the game)_**
+**_Figure: main menu(from main page tap the top left corner)_**
 
 ![language](https://user-images.githubusercontent.com/48543658/54832756-c0652d00-4cf7-11e9-8931-807a1a1c2260.jpg)
 
@@ -50,6 +34,22 @@ Once the user open this game, it will first come out a screen to allow the user 
 ![](https://user-images.githubusercontent.com/48543658/54832733-ae838a00-4cf7-11e9-88cc-b66b0cfe361b.jpg)
 
 **_Figure: how to play_**
+
+![](https://user-images.githubusercontent.com/48543658/54831271-ffde4a00-4cf4-11e9-85a6-847ac0f68720.jpg)
+
+**_Figure: before game (after choosing play game)_**
+
+![](https://user-images.githubusercontent.com/48543658/54831355-2a300780-4cf5-11e9-8e5d-b16d3e2b7732.jpg)
+
+**_Figure: splash screen of Tetris_**
+
+![](https://user-images.githubusercontent.com/48543658/54831253-f7860f00-4cf4-11e9-816b-20d1afef6ca9.jpg)
+
+**_Figure: In-game_**
+
+![](https://user-images.githubusercontent.com/48543658/54831287-0b317580-4cf5-11e9-8dbc-9077e2381b04.jpg)
+
+**_Figure: result(after end the game)_**
 
 ![](https://user-images.githubusercontent.com/48543658/54833344-dcb59980-4cf8-11e9-9618-4d9ba41f3e71.jpg)
 
