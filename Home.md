@@ -3,6 +3,9 @@ Our team name is team-02. Our group has Mary as our team leader, Qiu E and Ashle
 # Overview of the gameplay
 This game allows multiplayer to play together. The game platform will target everyone from young kids to adults who prefer to play puzzle like games. It can also allow kids who are visually impact to play because it has colourful graphic and attractive design. It has simple iconic audio style.
 # Game screens and flow
+Once the user open this game, it will first come out a screen to allow the user choose login from Facebook or play as a guest, after choosing it will go to main menu page. On the main menu page, it allows user to choose audio, control, login, edit picture, view high score and play.
+Below are the flowchart of this game and the screens of the game.
+
 ![](https://user-images.githubusercontent.com/48543658/54835946-29e83a00-4cfe-11e9-9ddb-818fee206aac.jpg)
 
 _Figure: flowchart of the Tetris_
