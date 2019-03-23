@@ -59,3 +59,7 @@ As the player clicks on the tetris icon or the game itself, a colorful main scre
 
 **The main screen of the game as it is opened**
 ![](https://user-images.githubusercontent.com/48543658/54829644-cce68700-4cf1-11e9-96bc-8184b34eba8f.jpg)
+
+# Gameplay
+
+# Assets
