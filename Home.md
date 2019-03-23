@@ -8,12 +8,15 @@ Once the user open this game, it will first come out a screen to allow the user 
 Below are the flowchart of this game and the screens of the game.
 
 ![](https://user-images.githubusercontent.com/48543658/54835946-29e83a00-4cfe-11e9-9ddb-818fee206aac.jpg)
+
 _Figure: flowchart of the Tetris_
 
 ![](https://user-images.githubusercontent.com/48543658/54831171-d3c2c900-4cf4-11e9-91d0-e5775bbc9a26.jpg)
+
 _Figure: main page_
 
 ![](https://user-images.githubusercontent.com/48543658/54831196-e1784e80-4cf4-11e9-8945-a1aa7ae07dda.jpg)
+
 _Figure: main screen_
 
 ![](https://user-images.githubusercontent.com/48543658/54831216-eb01b680-4cf4-11e9-81e1-ed0d107103ea.jpg)
