@@ -7,25 +7,25 @@ Once the user open this game, it will first come out a screen to allow the user 
 
 **Below are the flowchart of this game and the screens of the game.**
 
-![](https://user-images.githubusercontent.com/48543658/54835946-29e83a00-4cfe-11e9-9ddb-818fee206aac.jpg)
+![flowchart](https://user-images.githubusercontent.com/48543658/54867404-c5d77b80-4dba-11e9-973d-4280adf1bedd.jpg)
 
 **_Figure: flowchart of the Tetris_**
 
-![](https://user-images.githubusercontent.com/48543658/54831171-d3c2c900-4cf4-11e9-91d0-e5775bbc9a26.jpg)
+![mainpage](https://user-images.githubusercontent.com/48543658/54831171-d3c2c900-4cf4-11e9-91d0-e5775bbc9a26.jpg)
+
+**_Figure: login page_**
+
+![mainmenu](https://user-images.githubusercontent.com/48543658/54831196-e1784e80-4cf4-11e9-8945-a1aa7ae07dda.jpg)
 
 **_Figure: main page_**
 
-![](https://user-images.githubusercontent.com/48543658/54831196-e1784e80-4cf4-11e9-8945-a1aa7ae07dda.jpg)
+![](https://user-images.githubusercontent.com/48543658/54831216-eb01b680-4cf4-11e9-81e1-ed0d107103ea.jpg)
 
 **_Figure: main menu_**
 
-![](https://user-images.githubusercontent.com/48543658/54831216-eb01b680-4cf4-11e9-81e1-ed0d107103ea.jpg)
-
-**_Figure: menu tab_**
-
 ![](https://user-images.githubusercontent.com/48543658/54831271-ffde4a00-4cf4-11e9-85a6-847ac0f68720.jpg)
 
-**_Figure: before game_**
+**_Figure: before game (choose power)_**
 
 ![](https://user-images.githubusercontent.com/48543658/54831355-2a300780-4cf5-11e9-8e5d-b16d3e2b7732.jpg)
 
