@@ -5,7 +5,7 @@ This game allows multiplayer to play together. The game platform will target eve
 # Game screens and flow
 Once the user open this game, it will first come out a screen to allow the user choose login from Facebook or play as a guest, after choosing it will go to main menu page. On the main menu page, it allows user to choose audio, control, login, edit picture, view high score and play.
 
-**Below are the flowchart of this game and the screens of the game.**
+**Below are the flowchart of this game and the game screens on mobile phone.**
 
 ![flowchart](https://user-images.githubusercontent.com/48543658/54867404-c5d77b80-4dba-11e9-973d-4280adf1bedd.jpg)
 
