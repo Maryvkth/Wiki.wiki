@@ -7,7 +7,7 @@ Once the user open this game, it will first come out a screen to allow the user 
 
 **Below are the flowchart of this game and the game screens on mobile phone.**
 
-![](https://user-images.githubusercontent.com/48543658/54867775-24065d80-4dbf-11e9-8cd9-33fffd62e653.jpg)
+![](https://user-images.githubusercontent.com/48543658/54867805-8eb79900-4dbf-11e9-9add-e1b14caf3133.jpg)
 
 **_Figure: flowchart of the Tetris_**
 
