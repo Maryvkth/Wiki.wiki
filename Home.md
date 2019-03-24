@@ -1,7 +1,9 @@
 # Team and Title Details
 Our team name is team-02. Our group has Mary as our team leader, Qiu E and Ashley are the team members. Our title of the game is "**Tetris**"
+
 # Overview of the gameplay
 This game allows multiplayer to play together. The game platform will target everyone from young kids to adults who prefer to play puzzle like games. It can also allow kids who are visually impact to play because it has colourful graphic and attractive design. It has simple iconic audio style.
+
 # Game screens and flow
 Once the user open this game, it will first come out a screen to allow the user choose login from Facebook or play as a guest, after choosing it will go to main menu page. On the main menu page, it allows user to choose audio, control, login, edit picture, view high score and play.
 
@@ -61,5 +63,13 @@ As the player clicks on the tetris icon or the game itself, a colorful main scre
 ![](https://user-images.githubusercontent.com/48543658/54829644-cce68700-4cf1-11e9-96bc-8184b34eba8f.jpg)
 
 # Gameplay
+Tetris Blitz is about Tetrimino clear lines game. Player just need to tap the outline where they want to put the specific shape of Tetrimino with aim to clear more lines in order to get highest marks within two minutes. The Cascade will fall remaining pieces as far as they can. Cycle button will help player to find out more placement options. A good Cascade can clear multiple lines to score big points. The bars in either sides show Frenzy meter. As you clear several lines, Frenzy meter will rise. When it hit the top, the lines cleared are worth double points in this Frenzy mode. Frenzy blocks help you create longer Cascades and score more points. Player should keep clearing lines to stay longer in Frenzy mode. The game finished with showing result. Players can see their result on the Leaderboard together with their friends' results. The game support battle mode that player can compete with Facebook friends or players all over the world.
 
 # Assets
+**2D design:**
+o	Objects (Tetriminos)
+o	Background picture
+o	Buttons
+**Audio:**
+o	Background music
+o	Sound effect (click button, game over, stage props)
