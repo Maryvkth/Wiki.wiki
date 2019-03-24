@@ -8,54 +8,42 @@ This game allows multiplayer to play together. The game platform will target eve
 Once the user open this game, it will first come out a screen to allow the user choose login from Facebook or play as a guest, after choosing it will go to main menu page. On the main menu page, it allows user to choose audio, control, login, edit picture, view high score and play.
 
 **Below are the flowchart of this game and the game screens on mobile phone.**
-
 ![](https://user-images.githubusercontent.com/48543658/54867805-8eb79900-4dbf-11e9-9add-e1b14caf3133.jpg)
-
 **_Figure: flowchart of the Tetris_**
 
 ![mainpage](https://user-images.githubusercontent.com/48543658/54831171-d3c2c900-4cf4-11e9-91d0-e5775bbc9a26.jpg)
-
 **_Figure: login page_**
 
 ![mainmenu](https://user-images.githubusercontent.com/48543658/54831196-e1784e80-4cf4-11e9-8945-a1aa7ae07dda.jpg)
-
 **_Figure: main page_**
 
 ![](https://user-images.githubusercontent.com/48543658/54831216-eb01b680-4cf4-11e9-81e1-ed0d107103ea.jpg)
-
 **_Figure: main menu(from main page tap the top left corner)_**
 
 ![language](https://user-images.githubusercontent.com/48543658/54832756-c0652d00-4cf7-11e9-8931-807a1a1c2260.jpg)
-
 **_Figure: language_**
 
 ![](https://user-images.githubusercontent.com/48543658/54832751-b93e1f00-4cf7-11e9-8c34-7d6827456f0f.jpg)
-
 **_Figure: about_**
 
 ![](https://user-images.githubusercontent.com/48543658/54832733-ae838a00-4cf7-11e9-88cc-b66b0cfe361b.jpg)
-
 **_Figure: how to play_**
 
 ![](https://user-images.githubusercontent.com/48543658/54831271-ffde4a00-4cf4-11e9-85a6-847ac0f68720.jpg)
-
 **_Figure: before game (after choosing play game)_**
 
 ![](https://user-images.githubusercontent.com/48543658/54831355-2a300780-4cf5-11e9-8e5d-b16d3e2b7732.jpg)
-
 **_Figure: splash screen of Tetris_**
 
 ![](https://user-images.githubusercontent.com/48543658/54831253-f7860f00-4cf4-11e9-816b-20d1afef6ca9.jpg)
-
 **_Figure: In-game_**
 
 ![](https://user-images.githubusercontent.com/48543658/54831287-0b317580-4cf5-11e9-8dbc-9077e2381b04.jpg)
-
 **_Figure: result(after end the game)_**
 
 ![](https://user-images.githubusercontent.com/48543658/54833344-dcb59980-4cf8-11e9-9618-4d9ba41f3e71.jpg)
-
 **_Figure: high score_**
+
 # User interface
 As the player clicks on the tetris icon or the game itself, a colorful main screen as shown in the pictures below appears. This screen gives the player a rough idea on what they should expect and what the game is about.
 
@@ -67,9 +55,9 @@ Tetris Blitz is about Tetrimino clear lines game. Player just need to tap the ou
 
 # Assets
 **2D design:**
-o	Objects (Tetriminos)
-o	Background picture
-o	Buttons
+* Objects (Tetriminos)
+* Background picture
+* Buttons
 **Audio:**
-o	Background music
-o	Sound effect (click button, game over, stage props)
+* Background music
+* Sound effect (click button, game over, stage props)
