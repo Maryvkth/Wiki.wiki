@@ -1,3 +1,10 @@
 ## Running Battleship code
+* We used the git Bash for this
+* Commands like : ./build.sh and ./run.sh were used to build and run the game
+* cd "/c/Program Files" to change directory
+
+### Output
+
+
 
 ## Activities to Track using Toogl.com
