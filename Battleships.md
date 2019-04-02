@@ -24,7 +24,7 @@
 To convert the code from VB to C# we decided to use an online converter and its link is given below:
 http://converter.telerik.com/
 
-## List of all the files not being used or needed
+## List of all the files 
 
 ## Functional Issues (What works the way it should and what doesn't)
 
