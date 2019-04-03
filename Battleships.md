@@ -106,6 +106,8 @@ This file includes a number of utility methods for drawing and interacting with 
 ## Functional Issues (What works the way it should and what doesn't)
 **What works
 * The music
+* The opening or main game screen
+* Can select different ships
 
 **What doesn't work**
 * position of the ship can be confusing. If you press the up arrow the ship disappears
