@@ -114,10 +114,14 @@ This file includes a number of utility methods for drawing and interacting with 
 * After you hit one ship it doesn't swap to another player and swapping only occurs when you miss.
 
 ## To do, Fix me and bugs comments
+* fix the coordinates and make them more accurate
+* fix the grid
+* fix the code that have the bug of choosing the big ship then click on play button, the ships will disappear.
 
 ## New Features to be added
 It can also add in feature like 
 * change the colour of the ships.
 * change the grid like the player can face-to-face with each other and it will be easily to allow the player to know what is going on with their ships
+
 
   
