@@ -25,82 +25,82 @@ To convert the code from VB to C# we decided to use an online converter and its 
 http://converter.telerik.com/
 
 ## List of all the files 
-* AIHardPlayer.vb
+* AIHardPlayer.vb : 
 This file provide another player to play with us. It can know the directions of ship. If it found out the ship tiles, it will shoot at the point around the ship tiles till it destroy the ship. If the ship still cannot be destroyed, this player will know it is part of another ship, and will try to destroy all point that places around the tiles.
 
-* AIMediumPlayer.vb
+* AIMediumPlayer.vb : 
 This file is also provide another player, it will only try to destroy the ship, if it found a ship. 
 
-* AIPlayer.vb
+* AIPlayer.vb : 
 This file sames as the 2 files above, it can provide a simple player which is just randomly shooting and have the functionality of to generate coordinates and shoot at tiles.
 
-* AIOption.vb
+* AIOption.vb : 
 This file is given the user to choose which type of AIPlayer they prefer, it has different level, have easy, medium and hard level.
 
-* AttackResult.vb
+* AttackResult.vb : 
 This file is given the result after shot has been made.
 
-* BattleShipsGame.vb
+* BattleShipsGame.vb : 
 This file is the main part for the game, it will start the game after the players have deployed their ships and swap their turn to shoot.
 
-* Direction.vb
+* Direction.vb : 
 This file is provide the user to deploy their ship on the points they prefer. The ship can be either going left, right, up and down. 
 
-* ISeaGrid.vb
+* ISeaGrid.vb : 
 This file is provide each player to see what is going on with their ship and they can attack their opponents grid.
 
-* Player.vb
+* Player.vb : 
 This file is provide the player to has its own grid and enemy grid to allow the player to see whether the ships are deployed or are destroyed.
 
-1. * ResultOfAttack.vb
+* ResultOfAttack.vb : 
 This file is given the result for the attack whether the user have shoot at the point, have destroyed the ship or doesn't shoot anything.
 
-* SeaGrid.vb
+* SeaGrid.vb : 
 This file is the grid upon which the ships are deployed. It can be used to mask the position of the ships.
 
-* SeaGridAdapter.vb
+* SeaGridAdapter.vb : 
 This file allows the change in sea grid view. If a ship is presented, it will change the view from the sea tile to the ship tiles.
 
-* Ship.vb
+* Ship.vb : 
 This file is about the ship. The ship can know all the details about itself. It can know the location of itself and know whether is it deployed or destroyed. 
 
-* ShipName.vb
+* ShipName.vb : 
 This file is provides the name for all the ships in the game.
 
-* Tile.vb
+* Tile.vb : 
 This file allow tile know its location on the grid, it can know whether it is a ship or a point that shot before.
 
-* TileView.vb
+* TileView.vb : 
 This file provide visibility for given tile. The viewer can see sea, can see whethter the tile have missed, it is a ship or it has hit something.
 
-* DeploymentController.vb
+* DeploymentController.vb : 
 This file control the players action during the deployment phase. If the tile is not enough space for a ship to deploy, it will not deploy the ship.
 
-* DiscoveryController.vb
+* DiscoveryController.vb : 
 This file is used to handle the battle phase. If the mouse is clicking on one point, it will shoot at that point.
 
-* EndingGameController.cb
+* EndingGameController.cb : 
 This file is responsible for managing the interactions at the end of a game. It will show out whether the player is win or lose.
 
-* GameController.vb
+* GameController.vb : 
 This file is used for controlling the game, managing user input and displaying the current state of the game. 
 
-* GameLogic.vb
+* GameLogic.vb : 
 This file is used to open the window and play music file, call the function until the Game state is quit.
 
-* GameResources.vb
+* GameResources.vb : 
 This file is used to store all the fonts, images, music and more. 
 
-* GameState.vb
+* GameState.vb : 
 This file is used to represent the state of the battleships gameplay. It is used to control the actions and view displayed to the player.
 
-* HighScoreController.vb
+* HighScoreController.vb : 
 This file is used to control displaying and collecting high score data.
 
-* MenuController.vb
+* MenuController.vb : 
 This file handles the drawing and user interactions from the menus in the game. It will display the menu of the game.
 
-* UtilityFunctions.vb
+* UtilityFunctions.vb : 
 This file includes a number of utility methods for drawing and interacting with mouse. 
 
 ## Functional Issues (What works the way it should and what doesn't)
