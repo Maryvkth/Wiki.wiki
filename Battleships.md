@@ -105,6 +105,9 @@ This file includes a number of utility methods for drawing and interacting with 
 
 ## Functional Issues (What works the way it should and what doesn't)
 
+**What doesn't work**
+* position of the ship can be confusing. If you press the up arrow the ship disappears
+
 ## To do, Fix me and bugs comments
 
 ## New Features to be added
