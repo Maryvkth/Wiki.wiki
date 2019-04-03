@@ -111,6 +111,8 @@ This file includes a number of utility methods for drawing and interacting with 
 ## To do, Fix me and bugs comments
 
 ## New Features to be added
-
+It can also add in feature like 
+* change the colour of the ships.
+* change the grid like the player can face-to-face with each other and it will be easily to allow the player to know what is going on with their ships
 
   
