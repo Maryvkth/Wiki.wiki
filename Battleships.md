@@ -104,9 +104,14 @@ This file handles the drawing and user interactions from the menus in the game. 
 This file includes a number of utility methods for drawing and interacting with mouse. 
 
 ## Functional Issues (What works the way it should and what doesn't)
+**What works
+* The music
 
 **What doesn't work**
 * position of the ship can be confusing. If you press the up arrow the ship disappears
+* inaccurate coordinates. We cant move to the upper parts of the grid
+* Cannot play using the big ship. When selected, the ship just disappears.
+* After you hit one ship it doesn't swap to another player and swapping only occurs when you miss.
 
 ## To do, Fix me and bugs comments
 
