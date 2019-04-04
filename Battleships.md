@@ -22,7 +22,7 @@
 ## Code Conversion
 To convert the code from VB to C# we decided to use an online converter and its link is given below:
 http://converter.telerik.com/
-Then, use Xamarin to commit all C# files to GitHub.
+Then, upload C# files to GitHub.
 
 ## List of all the files 
 * AIHardPlayer.vb : 
