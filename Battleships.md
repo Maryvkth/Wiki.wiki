@@ -116,6 +116,7 @@ This file includes a number of utility methods for drawing and interacting with 
 * After you hit one ship it doesn't swap to another player and swapping only occurs when you miss.
 
 ## To do, Fix me and bugs comments
+From the files there were no todo or fix me comments but we just listed a few that we came up with as a team
 * fix the coordinates and make them more accurate
 * fix the grid
 * fix the code that have the bug of choosing the big ship then click on play button, the ships will disappear.
